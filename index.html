@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Registration Form</h1>
+        <p>Bangalore Institute of Technology, Bengaluru</p>
+    </header>
+
+    <main class="container">
+
+        <form id="regForm" action="submit.php" method="post" novalidate>
+
+            <!-- PERSONAL DETAILS -->
+
+            <h2>Personal Details</h2>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name">
+                    <p class="error">Please enter your name (only letters, at least 3).</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="usn">USN *</label>
+                    <input type="text" id="usn" name="usn" placeholder="Example: 1BI24CS001">
+                    <p class="error">Please enter a valid USN (Example: 1BI24CS001).</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="dob">Date of Birth *</label>
+                    <input type="date" id="dob" name="dob">
+                    <p class="error">Please select your date of birth.</p>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender *</label>
+                    <div class="options">
+                        <label><input type="radio" name="gender" value="Male"> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Other"> Other</label>
+                    </div>
+                    <p class="error">Please select your gender.</p>
+                </div>
+            </div>
+
+            <!-- CONTACT DETAILS -->
+
+            <h2>Contact Details</h2>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com">
+                    <p class="error">Please enter a valid email.</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="10 digit mobile number">
+                    <p class="error">Please enter a valid 10 digit mobile number.</p>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Address *</label>
+                <textarea id="address" name="address" rows="3" placeholder="Enter your address"></textarea>
+                <p class="error">Please enter your address.</p>
+            </div>
+
+            <!-- ACADEMIC DETAILS -->
+
+            <h2>Academic Details</h2>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="branch">Branch *</label>
+                    <select id="branch" name="branch">
+                        <option value="">-- Select Branch --</option>
+                        <option>Computer Science and Engineering</option>
+                        <option>Information Science and Engineering</option>
+                        <option>Artificial Intelligence and Machine Learning</option>
+                        <option>Electronics and Communication Engineering</option>
+                        <option>Electrical and Electronics Engineering</option>
+                        <option>Mechanical Engineering</option>
+                        <option>Civil Engineering</option>
+                    </select>
+                    <p class="error">Please select your branch.</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="semester">Semester *</label>
+                    <select id="semester" name="semester">
+                        <option value="">-- Select Semester --</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                    </select>
+                    <p class="error">Please select your semester.</p>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Skills (select at least one) *</label>
+                <div class="options">
+                    <label><input type="checkbox" name="skills[]" value="C"> C</label>
+                    <label><input type="checkbox" name="skills[]" value="Java"> Java</label>
+                    <label><input type="checkbox" name="skills[]" value="Python"> Python</label>
+                    <label><input type="checkbox" name="skills[]" value="HTML/CSS"> HTML/CSS</label>
+                    <label><input type="checkbox" name="skills[]" value="JavaScript"> JavaScript</label>
+                    <label><input type="checkbox" name="skills[]" value="PHP"> PHP</label>
+                    <label><input type="checkbox" name="skills[]" value="SQL"> SQL</label>
+                </div>
+                <p class="error">Please select at least one skill.</p>
+            </div>
+
+            <div class="form-group">
+                <label class="agree">
+                    <input type="checkbox" id="agree" name="agree" value="yes">
+                    I confirm that the above information is correct.
+                </label>
+                <p class="error">Please tick this box to continue.</p>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="btn">Submit</button>
+                <button type="reset" class="btn btn-grey">Reset</button>
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Programming Assignment 2 | Made with HTML, CSS, JavaScript, jQuery and PHP</p>
+    </footer>
+
+    <script src="js/jquery.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

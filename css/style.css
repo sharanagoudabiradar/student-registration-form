@@ -1,0 +1,263 @@
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+
+/* =========================
+   HEADER AND FOOTER
+========================= */
+
+header {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+footer {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   FORM BOX
+========================= */
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 18px;
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 5px;
+    margin: 20px 0 15px;
+}
+
+h2:first-of-type {
+    margin-top: 0;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row .form-group {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group > label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 8px 0;
+}
+
+.agree {
+    font-weight: normal;
+}
+
+
+/* =========================
+   ERRORS
+========================= */
+
+.error {
+    display: none;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.invalid input,
+.invalid select,
+.invalid textarea {
+    border-color: #dc2626;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    margin: 5px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-grey {
+    background-color: #64748b;
+}
+
+.btn-grey:hover {
+    background-color: #475569;
+}
+
+
+/* =========================
+   RESULT PAGE (submit.php)
+========================= */
+
+.success {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.failed {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.failed ul {
+    margin: 10px 0 0 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th {
+    width: 35%;
+    background-color: #f1f5f9;
+}
+
+tr:hover td {
+    background-color: #f8fafc;
+}
+
+.reg-no {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+
+/* =========================
+   RESPONSIVE AND PRINT
+========================= */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
+
+@media print {
+
+    header, footer, .buttons {
+        display: none;
+    }
+
+    .container {
+        box-shadow: none;
+        margin: 0;
+    }
+}
