@@ -2,7 +2,11 @@
 
 Programming Assignment 2 - a web application with HTML, CSS, JavaScript, jQuery and PHP for an online student registration form. When the form is submitted, PHP shows the entered details on the browser in a formatted table.
 
-Live website: (link added after deployment)
+Live website: https://student-registration-form-3h43.onrender.com/
+
+GitHub: https://github.com/sharanagoudabiradar/student-registration-form
+
+(Free hosting: the first visit after some time may take about 50 seconds to load.)
 
 ## Features
 
